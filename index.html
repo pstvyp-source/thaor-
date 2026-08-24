@@ -1,0 +1,13 @@
+const audio = document.getelementById("sound")
+let isplaying =false;
+function play Audionce() {
+    if(!isplaying) {
+audio.play().catch((e)=>{
+console.log("Autoplay blocked:",e);
+});
+isplaying = true;
+    }
+}
+window.addEventlistener("click", playAudioOnce);  
+window.addEventlistener("touchstart", playAudioOnce);
+window.addEventlistener("keydowm", playAudioOnce);
